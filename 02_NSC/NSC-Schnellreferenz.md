@@ -1,0 +1,7 @@
+- [[02_NSC/Captain_Larius|Captain Larius]] - Vorgesetzter der Rekruten, Briefing & Sold
+- [[02_NSC/Daren|Daren]] - Kontaktmann der Horizon Chasers, spricht die Gruppe in der Taverne an
+- [[02_NSC/Josephine|Josephine]] - Beobachtend, kontrolliert, wichtige Unterstützerin der Chasers
+- [[02_NSC/Billiam|Billiam]] - Nervöser Halbling, Teil des Chaser-Teams
+- [[02_NSC/Veilkeeper_Council|Veilkeeper Council]] - Führungsebene hinter der Wahrheit
+- [[02_NSC/Veilkeeper_Summoner|Veilkeeper Summoner]] - Beschwörer-Magier (Statblock vorhanden)
+- [[02_NSC/Veilkeeper_Guardian|Veilkeeper Guardian]] - Eliteschützer / Bossgegner eines Pfades
